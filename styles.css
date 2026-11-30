@@ -1303,7 +1303,8 @@ td {
 }
 
 .taniti-footer {
-  background: #eef0ff;
+  /* background: #eef0ff; */
+  background: #f6efe2;
   color: #151b2a;
   font-family: Arial, sans-serif;
   padding: 2rem 1rem 1.25rem;
@@ -1402,7 +1403,8 @@ td {
     max-width: 1240px;
     margin: 2rem auto 0;
     padding: clamp(1.5rem, 5vw, 4rem);
-    background: #eef0ff;
+    /* background: #eef0ff;  */
+    background: #f6efe2;
 }
 
 .about-hero-copy h1 {
@@ -1421,6 +1423,7 @@ td {
 
 .about-kicker {
     margin: 0 0 0.75rem;
+    /* color: #4859b8; */
     color: #4859b8;
     font-size: 0.8rem;
     font-weight: 700;
@@ -1475,7 +1478,8 @@ td {
 
 .about-highlights {
     padding: clamp(3rem, 6vw, 5rem) 1rem;
-    background: #f7f8ff;
+    /* background: #f7f8ff; */
+    background: #f6efe2;
 }
 
 .about-section-heading,
@@ -1546,7 +1550,8 @@ td {
     margin: 3rem auto 0;
     padding: clamp(1.5rem, 4vw, 2.5rem);
     border-radius: 8px;
-    background: #eef0ff;
+    /* background: #eef0ff; */
+    background: #f6efe2;
 }
 
 .about-visit h2 {
